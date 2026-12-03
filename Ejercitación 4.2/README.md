@@ -1,32 +1,31 @@
 # 📑 Índice
 
-## Ejercitación 3.
+## Ejercitación 4.2
 
-### 
+### Bloque I: Control de Errores Básico, Captura y Garantía de Limpieza
 
--[](./3.-Ejercicio-01)
+-[Ejercicio 1: Captura de Excepciones Aritméticas y Control de Entrada (PromedioPrestamos)](./4.2-Ejercicio-01)
 <br>
--[](./3.-Ejercicio-02)
+-[Ejercicio 2: Captura Múltiple y Bloque finally (CargaCodigosIsbn)](./4.2-Ejercicio-02)
 
-### 
+### Bloque II: Excepciones Personalizadas y Reglas de Negocio Bibliotecarias
 
--[](./3.-Ejercicio-03)
+-[Ejercicio 3: Excepciones Verificadas (Checked) (EjemplarNoDisponibleException)](./4.2-Ejercicio-03)
 <br>
--[](./3.-Ejercicio-04)
+-[Ejercicio 4: Propagación de Excepciones en la Pila (LimitePrestamosSuperadoException)](./4.2-Ejercicio-04)
 
-### 
+### Bloque III: Invariantes de Clase, Excepciones No Verificadas y Validación Defensiva
 
--[](./3.-Ejercicio-05)
+-[Ejercicio 5: Excepciones No Verificadas (Unchecked) e Invariantes (IsbnInvalidoException)](./4.2-Ejercicio-05)
 <br>
--[](./3.-Ejercicio-06)
+-[Ejercicio 6: Transición de Estado Inválida (SancionUsuarioException)](./4.2-Ejercicio-06)
 
+### Bloque IV: Colecciones Dinámicas, Jerarquías y Procesamiento Defensivo
 
-### 
-
--[](./3.-Ejercicio-07)
+-[Ejercicio 7: Búsquedas Defensivas en Colecciones (LibroNoEncontradoException)](./4.2-Ejercicio-07)
 <br>
--[](./3.-Ejercicio-08)
+-[Ejercicio 8: Re-lanzamiento de Excepciones y Auditoría (ServicioPrestamos)](./4.2-Ejercicio-08)
 <br>
--[](./3.-Ejercicio-09)
+-[Ejercicio 9: Control de Duplicados en Colecciones (LibroDuplicadoException)](./4.2-Ejercicio-09)
 <br>
--[](./3.-Ejercicio-10)
+-[Ejercicio 10: Integración Arquitectónica - Sistema Completo de Devoluciones (ProcesadorDevolucion)](./4.2-Ejercicio-10)
