@@ -1,32 +1,31 @@
 # 📑 Índice
 
-## Ejercitación 3.
+## Ejercitación 4.1
 
-### 
+### Bloque I: Fundamentos del Control de Excepciones y Bloque try-catch-finally
 
--[](./3.-Ejercicio-01)
+-[Ejercicio 1: Captura Básica y Control de Entrada (PromedioEstudiante)](./4.1-Ejercicio-01)
 <br>
--[](./3.-Ejercicio-02)
+-[Ejercicio 2: Captura Múltiple y Bloque finally (CargaNotasExamen)](./4.1-Ejercicio-02)
 
-### 
+### Bloque II: Propagación de Excepciones (throws) y Excepciones Personalizadas
 
--[](./3.-Ejercicio-03)
+-[Ejercicio 3: Creación de Excepciones Verificadas (Checked) (NotaInvalidaException)](./4.1-Ejercicio-03)
 <br>
--[](./3.-Ejercicio-04)
+-[Ejercicio 4: Propagación de Excepciones a través de la Pila de Llamadas (InscripcionCurso)](./4.1-Ejercicio-04)
 
-### 
+### Bloque III: Invariantes de Clase, Validación Defensiva e Incompatibilidad de Estado
 
--[](./3.-Ejercicio-05)
+-[Ejercicio 5: Excepciones No Verificadas (Unchecked) (LegajoInvalidoException)](./4.1-Ejercicio-05)
 <br>
--[](./3.-Ejercicio-06)
+-[Ejercicio 6: Transición de Estado Invalida (AulaVirtualException)](./4.1-Ejercicio-06)
 
+### Bloque IV: Gestión Avanzada de Excepciones, Jerarquías y Buenas Prácticas
 
-### 
-
--[](./3.-Ejercicio-07)
+-[Ejercicio 7: Re-lanzamiento de Excepciones (Exception Rethrowing) (SistemaTitulacion)](./4.1-Ejercicio-07)
 <br>
--[](./3.-Ejercicio-08)
+-[Ejercicio 8: Encadenamiento de Excepciones (Chained Exceptions) (ServicioAutenticacion)](./4.1-Ejercicio-08)
 <br>
--[](./3.-Ejercicio-09)
+-[Ejercicio 9: Control de Excepciones en Colecciones (RegistroMatriculas)](./4.1-Ejercicio-09)
 <br>
--[](./3.-Ejercicio-10)
+-[Ejercicio 10: Integración Arquitectónica - Procesamiento Defensivo Completo (ProcesadorMatricula)](./4.1-Ejercicio-10)
