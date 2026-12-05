@@ -8,3 +8,4 @@ Finalmente, en el main creé un producto geek estándar y una figura coleccionab
 
 De esta manera, pude comprobar cómo funciona la sobrescritura de métodos en Java y cómo una subclase puede adaptar un comportamiento heredado según sus propias características.
 
+<img width="272" height="190" alt="image" src="https://github.com/user-attachments/assets/26cd7a8c-1f4d-4b12-b38d-ba880dc0fae1" />
