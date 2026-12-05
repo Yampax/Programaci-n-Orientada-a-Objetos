@@ -6,3 +6,5 @@ En el constructor de Comic utilicé super() para inicializar los atributos hered
 Finalmente, desde el método main instancié un objeto Comic y comprobé que podía acceder tanto a los atributos heredados mediante sus getters como al atributo propio de la clase. También realicé una modificación del precio utilizando su setter.
 
 De esta manera, pude comprobar cómo funciona la herencia en Java, cómo se comparten características entre clases y cómo una subclase puede incorporar sus propios atributos y comportamientos.
+
+<img width="231" height="108" alt="image" src="https://github.com/user-attachments/assets/d7a15a4d-6093-4fc7-a5a5-db9312965c17" />
