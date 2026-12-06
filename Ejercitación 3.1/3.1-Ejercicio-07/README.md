@@ -6,3 +6,4 @@ También sobrescribí el método calcularPrecioVenta() utilizando @Override. Den
 
 Finalmente, desde el main creé un objeto MangaImportado y comprobé que podía acceder a los atributos heredados y a los propios, además de obtener el precio final.
 
+<img width="287" height="188" alt="image" src="https://github.com/user-attachments/assets/ed8164cd-c934-4767-89bc-e6170fc63983" />
