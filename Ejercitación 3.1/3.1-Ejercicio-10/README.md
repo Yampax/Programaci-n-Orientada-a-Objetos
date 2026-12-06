@@ -7,3 +7,5 @@ Primero obtuve el precio de venta mediante calcularPrecioVenta(), respetando los
 Finalmente, mostré por consola el precio original, el porcentaje de descuento, el monto descontado y el precio final de cada artículo.
 
 De esta manera pude integrar los conceptos de herencia, polimorfismo, sobrescritura de métodos y comprobación de tipos, utilizando una solución que permite procesar diferentes productos sin tener que crear un procedimiento independiente para cada categoría.
+
+<img width="353" height="468" alt="image" src="https://github.com/user-attachments/assets/9c231278-8838-4452-ba7a-fe3d28b8ed47" />
